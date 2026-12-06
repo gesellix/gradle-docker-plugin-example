@@ -10,7 +10,7 @@ import de.gesellix.gradle.docker.tasks.DockerVersionTask
 plugins {
   id("io.github.ben-manes.versions") version "0.67.0"
   id("org.sonatype.gradle.plugins.scan") version "4.2.0-01"
-  id("de.gesellix.docker") version "2.0.202607271700"
+  id("de.gesellix.docker") version "2.0.202612061120"
 }
 
 ossIndexAudit {
