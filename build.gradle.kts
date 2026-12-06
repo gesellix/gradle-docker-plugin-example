@@ -3,18 +3,6 @@ import de.gesellix.gradle.docker.tasks.DockerInfoTask
 import de.gesellix.gradle.docker.tasks.DockerPingTask
 import de.gesellix.gradle.docker.tasks.DockerVersionTask
 
-buildscript {
-  repositories {
-    mavenCentral()
-    gradlePluginPortal()
-  }
-
-  dependencies {
-    classpath("de.gesellix:docker-client:2.0.202607271550-groovy-4")
-    classpath(localGroovy())
-  }
-}
-
 // Works with Gradle 2.1+.
 // For the old configuration see https://plugins.gradle.org/plugin/de.gesellix.docker
 // or use the pluginManagement in the settings.gradle.kts
