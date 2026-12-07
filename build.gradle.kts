@@ -9,7 +9,7 @@ import de.gesellix.gradle.docker.tasks.DockerVersionTask
 // to configure another repository.
 plugins {
   id("io.github.ben-manes.versions") version "0.67.0"
-  id("org.sonatype.gradle.plugins.scan") version "4.2.0-01"
+  id("org.sonatype.gradle.plugins.scan") version "4.2.0-02"
   id("de.gesellix.docker") version "2.0.202612061120"
 }
 
